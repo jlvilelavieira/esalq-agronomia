@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite assim."
+title: "Acervo Agronomia ESALQ: resumos de disciplinas, fichas do GAPE e sínteses temáticas"
+authors:
+  - family-names: "Vilela Vieira"
+    given-names: "José Luís"
+type: dataset
+version: "1.0"
+date-released: "2026-12-17"
+license: CC-BY-NC-4.0
+url: "https://jlvilelavieira.github.io/esalq-agronomia/"
+repository-code: "https://github.com/jlvilelavieira/esalq-agronomia"
+keywords: [agronomia, ESALQ, fertilidade do solo, nutrição de plantas, adubação, cana-de-açúcar, GAPE]

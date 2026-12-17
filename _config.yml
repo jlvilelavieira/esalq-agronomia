@@ -1,0 +1,22 @@
+title: Acervo Agronomia ESALQ
+description: >-
+  Resumos de 65 disciplinas de Engenharia Agronômica da ESALQ-USP, fichas de aulas de solos e adubação,
+  material técnico do GAPE e sínteses temáticas, com busca e fonte em cada afirmação. Uso livre para estudo.
+url: https://jlvilelavieira.github.io
+baseurl: /esalq-agronomia
+lang: pt_BR
+locale: pt_BR
+theme: minima
+markdown: kramdown
+image: /assets/og-image.png
+logo: /assets/og-image.png
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+# Contador de visitas sem cookies: crie uma conta grátis em goatcounter.com e ponha aqui o código (ex.: acervo-agronomia)
+goatcounter: ""
+# Google Search Console: cole aqui o código de verificação do tipo "meta tag"
+webmaster_verifications:
+  google: ""
+header_pages: [busca.md, disciplinas/index.md, nucleo/index.md, sinteses/index.md, gape/index.md, sobre.md]
+exclude: [README.md, LICENSE.md, _stats.json, CITATION.cff]

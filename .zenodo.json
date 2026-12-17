@@ -1,0 +1,9 @@
+{
+  "title": "Acervo Agronomia ESALQ: resumos de disciplinas, fichas do GAPE e sínteses temáticas",
+  "upload_type": "dataset",
+  "description": "Resumos de 65 disciplinas do curso de Engenharia Agronômica da ESALQ-USP, fichas de aulas de solos, fertilidade e adubação, material técnico do GAPE (Grupo de Apoio à Pesquisa e Extensão, com clientes anonimizados) e 11 sínteses temáticas. Cada afirmação traz a fonte. Material de estudo, não é recomendação técnica.",
+  "creators": [{"name": "Vilela Vieira, José Luís"}],
+  "license": "cc-by-nc-4.0",
+  "language": "por",
+  "keywords": ["agronomia", "ESALQ", "fertilidade do solo", "nutrição de plantas", "adubação", "cana-de-açúcar", "GAPE"]
+}
