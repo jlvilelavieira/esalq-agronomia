@@ -36,4 +36,4 @@ dados brutos soja [fazenda]; planilha soja [grupo agrícola]; grãos por planta 
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

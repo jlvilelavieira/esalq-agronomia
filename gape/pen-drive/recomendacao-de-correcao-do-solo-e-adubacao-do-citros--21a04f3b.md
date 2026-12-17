@@ -70,4 +70,4 @@ Nota de leitura: o conteúdo de quase todas as tabelas (1–18, 21) não foi ext
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

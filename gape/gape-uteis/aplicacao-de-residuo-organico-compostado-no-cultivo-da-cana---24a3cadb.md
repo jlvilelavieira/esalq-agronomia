@@ -54,4 +54,4 @@ composto orgânico cana-de-açúcar; resíduo compostado cana; fosfatagem compos
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

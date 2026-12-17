@@ -53,4 +53,4 @@ análise de variância algodão K_FOLHA_ PRODUTIVID; teste Tukey época dose; re
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

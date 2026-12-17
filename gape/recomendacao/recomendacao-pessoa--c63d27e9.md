@@ -48,4 +48,4 @@ Brachiaria humidicola; braquiária sementes; correção de solo pivô; calagem V
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

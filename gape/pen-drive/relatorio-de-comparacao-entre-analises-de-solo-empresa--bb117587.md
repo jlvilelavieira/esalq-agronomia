@@ -41,4 +41,4 @@ Nota de leitura: documento é rascunho incompleto (introdução truncada, sem co
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

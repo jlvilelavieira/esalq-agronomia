@@ -37,4 +37,4 @@ análise de solo [fazenda] milho; quadra 06-16 17-30 32-31 46 47 45-48; pH CaCl2
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

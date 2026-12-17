@@ -46,4 +46,4 @@ conversão de unidades análise de solo; mg/dm3 para kg/ha; equivalência meq/10
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

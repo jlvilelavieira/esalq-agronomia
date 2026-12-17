@@ -38,4 +38,4 @@ volatilização N cana-de-açúcar; coletores esponja; [usina]; Iracemápolis; R
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

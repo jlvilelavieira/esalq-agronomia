@@ -41,4 +41,4 @@ análise de variância soja população, regressão dose população, teste de T
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

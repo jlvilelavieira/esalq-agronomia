@@ -41,4 +41,4 @@ absorção de nutrientes algodão; marcha de absorção algodão; exportação N
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

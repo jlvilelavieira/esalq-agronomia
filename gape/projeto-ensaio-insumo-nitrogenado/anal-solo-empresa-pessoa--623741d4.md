@@ -45,4 +45,4 @@ laudo análise de solo soja milho; saturação por bases 70%; relação Ca/Mg Ca
 
 {% endraw %}
 
-[← Projeto ensaio insumo nitrogenado](./) · [GAPE](../) · [painel](../../)
+[← Projeto de ensaio com insumo nitrogenado](./) · [GAPE](../) · [painel](../../)

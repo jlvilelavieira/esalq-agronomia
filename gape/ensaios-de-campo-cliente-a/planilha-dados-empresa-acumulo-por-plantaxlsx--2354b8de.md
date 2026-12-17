@@ -38,4 +38,4 @@ acúmulo de nutrientes por planta; marcha de absorção; dados de laboratório; 
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

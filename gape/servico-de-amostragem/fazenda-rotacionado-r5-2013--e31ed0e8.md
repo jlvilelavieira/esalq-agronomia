@@ -33,4 +33,4 @@ análise de solo Juruena MT 2013; [fazenda] Retiro 05; saturação por bases V% 
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

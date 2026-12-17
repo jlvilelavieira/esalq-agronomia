@@ -58,4 +58,4 @@ adubação potássica soja; potássio em solo de cerrado Bahia; cloreto de potá
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

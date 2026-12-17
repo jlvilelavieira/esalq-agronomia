@@ -34,4 +34,4 @@ Material comercial de 10 páginas sobre o [produto comercial], fertilizante com 
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

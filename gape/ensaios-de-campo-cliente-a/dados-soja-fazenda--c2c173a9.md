@@ -43,4 +43,4 @@ potássio soja [fazenda]; grãos por planta soja; vagens por planta; produtivida
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

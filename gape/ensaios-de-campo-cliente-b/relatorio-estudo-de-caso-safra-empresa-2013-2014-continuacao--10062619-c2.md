@@ -45,4 +45,4 @@ safra 2013/2014 [empresa] versão anterior; [fazenda] Terceira Etapa milho 167 s
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

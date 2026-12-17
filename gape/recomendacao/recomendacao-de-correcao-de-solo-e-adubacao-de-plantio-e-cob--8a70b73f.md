@@ -64,4 +64,4 @@ milho; Zea mays; calagem milho V 70%; PRNT 180 calcário; cloreto de potássio p
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

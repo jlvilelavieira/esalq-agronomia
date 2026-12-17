@@ -30,4 +30,4 @@ PAEP programa de apoio a eventos no país; formulário AUXPE preenchimento; anex
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

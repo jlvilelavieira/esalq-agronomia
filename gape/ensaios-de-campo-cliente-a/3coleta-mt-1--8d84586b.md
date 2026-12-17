@@ -37,4 +37,4 @@ análise foliar algodão; tecido vegetal; [laboratório]; Primavera do Leste MT;
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

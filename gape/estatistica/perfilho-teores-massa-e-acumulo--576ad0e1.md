@@ -44,4 +44,4 @@ análise de variância dose; perfilhos; massa aérea raiz kg; teores N P K Ca Mg
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

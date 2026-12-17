@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Estatistica"
+title: "Estatística"
 ---
-# Estatistica
+# Estatística
 
 - [1. Dados_[usina]_Volatilização](1-dados-usina-volatilizacao--f8fc0bea.html)
 - [1. Dados_[usina]_Volatilização com planilha dinâmicas](1-dados-usina-volatilizacao-com-planilha-dinamicas--e993ea4f.html)

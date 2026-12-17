@@ -47,4 +47,4 @@ soja; adubação potássica; K2O; cobertura V4; plantio; produtividade; sacas po
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

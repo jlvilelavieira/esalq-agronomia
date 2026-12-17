@@ -41,4 +41,4 @@ análise de regressão NBPT; perda de N regressão; dose NBPT polinomial; modelo
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

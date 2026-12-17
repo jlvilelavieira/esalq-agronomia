@@ -42,4 +42,4 @@ contraste algodão [fazenda]; PRODUTIVID algodão contrastes; Scheffé algodão;
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

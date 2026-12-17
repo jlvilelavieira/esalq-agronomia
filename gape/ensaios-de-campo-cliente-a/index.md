@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Ensaios de campo cliente a"
+title: "Ensaios de campo — cliente A"
 ---
-# Ensaios de campo cliente a
+# Ensaios de campo — cliente A
 
 - [10COLETA_MT_2_3_4 - resultado de análise de tecido vegetal (algodão, Primavera do Leste-MT)](10coleta-mt-2-3-4-resultado-de-analise-de-tecido-vegetal-alg--1afd8cdd.html)
 - [11COLETA_MT_2_3_4 - resultado de análise de tecido vegetal (algodão, Primavera do Leste-MT)](11coleta-mt-2-3-4-resultado-de-analise-de-tecido-vegetal-alg--040657a2.html)

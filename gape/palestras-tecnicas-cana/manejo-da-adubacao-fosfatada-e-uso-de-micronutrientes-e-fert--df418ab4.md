@@ -63,4 +63,4 @@ fosfatagem cana-de-açúcar; manejo adubação fosfatada; fosfato natural reativ
 
 {% endraw %}
 
-[← Palestras tecnicas cana](./) · [GAPE](../) · [painel](../../)
+[← Palestras técnicas de cana](./) · [GAPE](../) · [painel](../../)

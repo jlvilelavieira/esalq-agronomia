@@ -33,4 +33,4 @@ histórico fertilidade [fazenda] milho; análise de solo safra 12-13; pH CaCl2 m
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

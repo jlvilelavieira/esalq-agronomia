@@ -51,4 +51,4 @@ calibração potássio soja; doses KCl PP V4 soja; adubação potássica soja [c
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Palestras tecnicas cana"
+title: "Palestras técnicas de cana"
 ---
-# Palestras tecnicas cana
+# Palestras técnicas de cana
 
 - [Manejo da adubação fosfatada e uso de micronutrientes e fertilizantes organominerais](manejo-da-adubacao-fosfatada-e-uso-de-micronutrientes-e-fert--df418ab4.html)
 - [Manejo da adubação nitrogenada em cana-de-açúcar: o estado da arte (pesquisas do CENA/USP)](manejo-da-adubacao-nitrogenada-em-cana-de-acucar-o-estado-da--966d0441.html)

@@ -45,4 +45,4 @@ algodão [fazenda] regressão dose; PRODUTIVID algodão [fazenda]; K_FOLHA_ bloc
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

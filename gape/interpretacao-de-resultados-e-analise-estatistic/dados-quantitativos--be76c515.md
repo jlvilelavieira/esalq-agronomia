@@ -38,4 +38,4 @@ dados fatorial nitrogênio potássio; planilha ensaio blocos; [fazenda]; [fazend
 
 {% endraw %}
 
-[← Interpretacao de resultados e analise estatistic](./) · [GAPE](../) · [painel](../../)
+[← Interpretação de resultados e análise estatística](./) · [GAPE](../) · [painel](../../)

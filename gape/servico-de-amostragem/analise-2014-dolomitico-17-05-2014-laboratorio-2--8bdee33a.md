@@ -33,4 +33,4 @@ análise de calcário dolomítico 2014; PRNT [empresa]; poder relativo de neutra
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

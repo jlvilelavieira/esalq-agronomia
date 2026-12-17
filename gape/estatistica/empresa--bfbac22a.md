@@ -44,4 +44,4 @@ O tratamento 1 tem o menor valor de massa seca e de teor de P nos dois solos. En
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

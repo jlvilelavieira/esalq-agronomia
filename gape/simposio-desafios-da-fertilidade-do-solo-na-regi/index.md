@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Simposio desafios da fertilidade do solo na regi"
+title: "Simpósio Desafios da Fertilidade do Solo na Região do Cerrado"
 ---
-# Simposio desafios da fertilidade do solo na regi
+# Simpósio Desafios da Fertilidade do Solo na Região do Cerrado
 
 - [finep](finep--b1cd528f.html)
 - [PAEP 2012 Simpósio (proposta SICAPES/CAPES, 1º Simpósio Desafios da Fertilidade do Solo na Região do Cerrado)](paep-2012-simposio-proposta-sicapes-capes-1o-simposio-desafi--1dcb0468.html)

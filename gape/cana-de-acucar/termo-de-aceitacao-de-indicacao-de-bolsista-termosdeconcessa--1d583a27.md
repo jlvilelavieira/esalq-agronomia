@@ -28,4 +28,4 @@ termo de aceitação bolsista CNPq 2014; projeto biofertilizantes resíduos sucr
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

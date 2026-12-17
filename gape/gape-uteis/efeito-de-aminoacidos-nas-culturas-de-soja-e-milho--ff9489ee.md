@@ -44,4 +44,4 @@ Palestra do I Ciclo de Palestras GAPE sobre o efeito de fertilizantes organomine
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

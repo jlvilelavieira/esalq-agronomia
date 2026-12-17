@@ -44,4 +44,4 @@ crotalária juncea cana-de-açúcar; adubação verde nitrogênio cana; rotaçã
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

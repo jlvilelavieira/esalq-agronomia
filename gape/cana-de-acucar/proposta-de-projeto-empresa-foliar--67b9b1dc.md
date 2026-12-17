@@ -56,4 +56,4 @@ adubação foliar cana-de-açúcar; soqueira; cana soca; nitrogênio foliar; mol
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

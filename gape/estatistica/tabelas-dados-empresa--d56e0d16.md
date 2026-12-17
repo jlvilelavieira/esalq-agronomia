@@ -32,4 +32,4 @@ tabela de dados experimento; tratamentos T1 a T4; repetições R1 R5; massa aér
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

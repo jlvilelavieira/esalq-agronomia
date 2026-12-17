@@ -41,4 +41,4 @@ contagem de estruturas soja; vagens por planta; grãos por vagem; total de grão
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

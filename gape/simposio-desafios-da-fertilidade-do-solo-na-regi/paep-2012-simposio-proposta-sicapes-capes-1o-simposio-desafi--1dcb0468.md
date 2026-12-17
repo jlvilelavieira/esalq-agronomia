@@ -53,4 +53,4 @@ PAEP CAPES 2012 simpósio; apoio a eventos no país CAPES; orçamento simpósio 
 
 {% endraw %}
 
-[← Simposio desafios da fertilidade do solo na regi](./) · [GAPE](../) · [painel](../../)
+[← Simpósio Desafios da Fertilidade do Solo na Região do Cerrado](./) · [GAPE](../) · [painel](../../)

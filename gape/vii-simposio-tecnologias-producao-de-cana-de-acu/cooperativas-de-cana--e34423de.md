@@ -30,4 +30,4 @@ Planilha com a relação de unidades da [cooperativa], com cidade, endereço, ba
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

@@ -48,4 +48,4 @@ calagem pastagem V%; necessidade de calagem fórmula PRNT; saturação por bases
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

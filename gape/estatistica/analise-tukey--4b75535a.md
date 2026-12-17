@@ -43,4 +43,4 @@ teste Tukey perda N; comparação de médias NBPT; ureia NBPT agrupamento; nitra
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

@@ -53,4 +53,4 @@ adubação potássica; KCl; K2O; plantio direto; rotação soja milheto algodão
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

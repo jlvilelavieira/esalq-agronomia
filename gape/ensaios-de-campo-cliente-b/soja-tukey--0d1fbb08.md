@@ -48,4 +48,4 @@ Tukey população soja, análise de variância tratamentos soja, teste de Tukey 
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

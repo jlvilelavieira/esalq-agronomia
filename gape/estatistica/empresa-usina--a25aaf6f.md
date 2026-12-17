@@ -39,4 +39,4 @@ perda acumulada N [usina]; ACUMU; regressão quadrática tempo perda N; Tukey NB
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

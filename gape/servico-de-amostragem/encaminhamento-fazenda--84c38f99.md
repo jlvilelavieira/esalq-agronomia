@@ -30,4 +30,4 @@ encaminhamento de amostras de solo; laboratório de solos ESALQ; [fazenda]; aná
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

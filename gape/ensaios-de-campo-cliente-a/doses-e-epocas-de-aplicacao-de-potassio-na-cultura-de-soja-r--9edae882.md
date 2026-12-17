@@ -84,4 +84,4 @@ potássio soja [fazenda] Acalanto [fazenda]; doses KCl pré-plantio V4 soja 2013
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

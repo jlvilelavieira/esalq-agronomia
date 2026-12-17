@@ -60,4 +60,4 @@ Nota de leitura: as Tabelas 2, 3, 4 e 6 (limites de interpretação) aparecem se
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

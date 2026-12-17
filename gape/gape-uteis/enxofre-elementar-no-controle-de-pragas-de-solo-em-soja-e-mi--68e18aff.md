@@ -66,4 +66,4 @@ enxofre elementar nematoides; [produto comercial] soja milho; [produto comercial
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

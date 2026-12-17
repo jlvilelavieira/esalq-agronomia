@@ -29,4 +29,4 @@ convite palestrantes simpósio fertilidade Cerrado 2014; carta convite palestran
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

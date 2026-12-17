@@ -39,4 +39,4 @@ análise de solo soja [fazenda]; pH P K Ca Mg Al H+Al SB CTC V% m%; atributos qu
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

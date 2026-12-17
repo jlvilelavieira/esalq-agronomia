@@ -34,4 +34,4 @@ soja [fazenda], produtividade, grãos por planta, vagens por planta, ANOVA, Tuke
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

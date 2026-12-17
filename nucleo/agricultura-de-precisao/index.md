@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Agricultura de precisao"
+title: "Agricultura de precisão"
 ---
-# Agricultura de precisao
+# Agricultura de precisão
 
 - [A Cana e a Agricultura de Precisão](ideanews2004--fa039e3e.html)
 - [Aliada potencial (condutividade elétrica do solo na agricultura de precisão)](ce2006--29e57516.html)

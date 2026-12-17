@@ -40,4 +40,4 @@ resultado final análise de solo pastagem; interpretação de fósforo resina; C
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

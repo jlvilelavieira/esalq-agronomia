@@ -35,4 +35,4 @@ histórico fertilidade solo [empresa]; análise química solo série 2005 2014; 
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

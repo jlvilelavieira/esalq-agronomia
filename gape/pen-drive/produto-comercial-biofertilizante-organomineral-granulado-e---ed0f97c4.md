@@ -66,4 +66,4 @@ biofertilizante organomineral cana; [produto comercial]; vinhaça concentrada; t
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

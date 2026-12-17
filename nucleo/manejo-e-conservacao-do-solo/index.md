@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Manejo e conservacao do solo"
+title: "Manejo e conservação do solo"
 ---
-# Manejo e conservacao do solo
+# Manejo e conservação do solo
 
 - [Aerofotos convencionais e imagens orbitais TM/LANDSAT no mapeamento morfopedológico em Santa Bárbara d'Oeste (SP)](aerofotos--c551da7a.html)
 - [Ambientes de produção de cana-de-açúcar na região Centro-Sul do Brasil](leitura-ambientes-de-prod-de-cana-de-acucar-na-reg-centro-sul-do-brasi--a99cfb08.html)

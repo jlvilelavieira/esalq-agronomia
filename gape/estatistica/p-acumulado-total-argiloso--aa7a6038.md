@@ -35,4 +35,4 @@ O acúmulo é menor no tratamento 1 e maior no tratamento 2, nesse solo. A recom
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

@@ -61,4 +61,4 @@ manejo do pastejo; altura de entrada e saída pastejo rotativo; interceptação 
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

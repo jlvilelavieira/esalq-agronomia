@@ -33,4 +33,4 @@ mapa de glebas; quadro de áreas; [fazenda]; [fazenda]; Tangará da Serra; pasta
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

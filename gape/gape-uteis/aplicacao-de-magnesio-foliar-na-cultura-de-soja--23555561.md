@@ -49,4 +49,4 @@ magnésio foliar soja; sulfato de magnésio aplicação foliar; estádios V4 R1 
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

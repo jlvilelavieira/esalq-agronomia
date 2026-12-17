@@ -43,4 +43,4 @@ análise de solo pH P dose coleta; pH CaCl2 4,20 5,93 6,31; fósforo coleta 105,
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

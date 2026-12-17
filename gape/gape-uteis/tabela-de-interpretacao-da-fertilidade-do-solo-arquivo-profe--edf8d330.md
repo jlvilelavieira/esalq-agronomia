@@ -51,4 +51,4 @@ interpretação análise de solo; fertilidade do solo níveis; muito baixo médi
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

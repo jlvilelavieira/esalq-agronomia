@@ -32,4 +32,4 @@ análise de solo soja Acalanto; fertilidade solo [grupo agrícola]; pH P K Ca Mg
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

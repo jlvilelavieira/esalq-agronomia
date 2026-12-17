@@ -49,4 +49,4 @@ Desembolso sugerido: 50% na assinatura (R$ 17.255,62); 25% seis meses depois (R$
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

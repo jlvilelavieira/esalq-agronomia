@@ -37,4 +37,4 @@ dados corrigidos soja [fazenda]; médias por tratamento soja PP V4; produtividad
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -32,4 +32,4 @@ soja Acalanto, ANOVA, Tukey, regressão dose, grãos por planta, vagens por plan
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

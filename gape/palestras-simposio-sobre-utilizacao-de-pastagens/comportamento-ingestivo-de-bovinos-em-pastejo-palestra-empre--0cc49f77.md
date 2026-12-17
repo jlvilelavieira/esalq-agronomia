@@ -58,4 +58,4 @@ comportamento ingestivo bovinos; tempo de pastejo min/dia; taxa de bocado; taxa 
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

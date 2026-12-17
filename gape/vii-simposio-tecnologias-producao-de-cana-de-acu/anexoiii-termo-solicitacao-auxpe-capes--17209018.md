@@ -30,4 +30,4 @@ CAPES AUXPE; auxílio financeiro projeto educacional e de pesquisa; anexo III po
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

@@ -39,4 +39,4 @@ Tukey tratamentos cana-de-açúcar; TAH tratamento 5; Zn foliar tratamento 4; TC
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Gape uteis"
+title: "Materiais úteis do GAPE"
 ---
-# Gape uteis
+# Materiais úteis do GAPE
 
 - [Adubação de Sistemas (antecipação da adubação fosfatada em milho-soja)](adubacao-de-sistemas-antecipacao-da-adubacao-fosfatada-em-mi--1cbeb443.html)
 - [Aplicação de Magnésio Foliar na Cultura de Soja](aplicacao-de-magnesio-foliar-na-cultura-de-soja--23555561.html)

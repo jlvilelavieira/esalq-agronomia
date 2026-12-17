@@ -34,4 +34,4 @@ palestrantes simpósio cana contato; lista de palestrantes cana-de-açúcar; mod
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

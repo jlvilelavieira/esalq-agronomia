@@ -47,4 +47,4 @@ potássio algodão; K2O extração algodoeiro; deficiência de potássio clorose
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

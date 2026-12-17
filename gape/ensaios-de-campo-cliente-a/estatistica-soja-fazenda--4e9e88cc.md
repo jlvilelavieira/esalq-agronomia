@@ -36,4 +36,4 @@ soja [fazenda] nutrientes; teores N P K Ca Mg S soja experimento; micronutriente
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

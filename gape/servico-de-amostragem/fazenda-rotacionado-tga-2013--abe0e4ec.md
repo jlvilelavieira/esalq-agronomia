@@ -30,4 +30,4 @@ análise de solo; laudo de fertilidade 2013; Tangará da Serra; [fazenda]; pasta
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

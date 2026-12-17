@@ -50,4 +50,4 @@ marcha de absorção algodão 2014; exportação N P K algodão caroço; matéri
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

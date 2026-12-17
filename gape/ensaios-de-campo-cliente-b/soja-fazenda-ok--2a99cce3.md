@@ -34,4 +34,4 @@ análise de solo, fertilidade, [fazenda], [empresa], soja, safra 2013-2014, pH C
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

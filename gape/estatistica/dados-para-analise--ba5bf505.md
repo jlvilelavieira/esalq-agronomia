@@ -41,4 +41,4 @@ dados análise perda N; NBPT doses; regressão perda nitrogênio entrada; Ureia 
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

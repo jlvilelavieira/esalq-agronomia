@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Servico de amostragem"
+title: "Serviço de amostragem"
 ---
-# Servico de amostragem
+# Serviço de amostragem
 
 - [13 14 15 16](13-14-15-16--618e35f4.html)
 - [17 18](17-18--c8591707.html)

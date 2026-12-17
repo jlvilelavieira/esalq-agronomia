@@ -54,4 +54,4 @@ ureia protegida nitrogênio; [produto comercial]; [produto comercial]; inibidor 
 
 {% endraw %}
 
-[← Projeto ensaio insumo nitrogenado](./) · [GAPE](../) · [painel](../../)
+[← Projeto de ensaio com insumo nitrogenado](./) · [GAPE](../) · [painel](../../)

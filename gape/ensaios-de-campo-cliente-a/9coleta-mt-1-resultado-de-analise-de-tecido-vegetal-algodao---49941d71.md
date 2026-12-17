@@ -36,4 +36,4 @@ algodão análise foliar época 9; tecido vegetal N P K Ca Mg S; GAPE 20ª remes
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

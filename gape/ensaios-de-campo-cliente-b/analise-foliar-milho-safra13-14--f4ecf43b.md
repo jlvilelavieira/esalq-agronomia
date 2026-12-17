@@ -34,4 +34,4 @@ análise foliar milho safra 13-14; teor foliar N P K Ca Mg S; micronutrientes fo
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Interpretacao de resultados e analise estatistic"
+title: "Interpretação de resultados e análise estatística"
 ---
-# Interpretacao de resultados e analise estatistic
+# Interpretação de resultados e análise estatística
 
 - [Dados Quantitativos](dados-quantitativos--be76c515.html)
 - [Dados Quantitativos - Analise estatistica](dados-quantitativos-analise-estatistica--db308d82.html)

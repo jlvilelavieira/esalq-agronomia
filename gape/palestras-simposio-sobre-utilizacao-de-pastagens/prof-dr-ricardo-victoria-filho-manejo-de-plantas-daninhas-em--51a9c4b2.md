@@ -65,4 +65,4 @@ plantas daninhas pastagens; manejo de juquira; herbicida 2,4-D picloram pastagem
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

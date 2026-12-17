@@ -36,4 +36,4 @@ fatorial aplicação produto cana [empresa]; TCH ATR TAH estatística; perfilhos
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

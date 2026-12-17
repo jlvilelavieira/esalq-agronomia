@@ -33,4 +33,4 @@ análise estatística; experimento em vasos; doses 0 10 15 20; perfilhamento; ma
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

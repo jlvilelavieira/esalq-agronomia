@@ -52,4 +52,4 @@ aditivo antimicrobiano pastagem; virginiamicina mistura mineral; monensina ganho
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

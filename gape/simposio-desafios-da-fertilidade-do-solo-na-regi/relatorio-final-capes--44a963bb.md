@@ -44,4 +44,4 @@ relatório final CAPES simpósio cerrado; 890 inscritos simpósio fertilidade; 7
 
 {% endraw %}
 
-[← Simposio desafios da fertilidade do solo na regi](./) · [GAPE](../) · [painel](../../)
+[← Simpósio Desafios da Fertilidade do Solo na Região do Cerrado](./) · [GAPE](../) · [painel](../../)

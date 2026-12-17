@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Materia organica do solo"
+title: "Matéria orgânica do solo"
 ---
-# Materia organica do solo
+# Matéria orgânica do solo
 
 - [Alterações na biodiversidade microbiana do solo devido ao cultivo agrícola](lsn5897-seminarios-estudantes-biodiversidade-e-mos--d8602a9a.html)
 - [Calculation of organic matter and nutrients stored in soils under contrasting management regimes](lsn5897-ellert-bettany-1995--f39f5525.html)

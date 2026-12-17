@@ -40,4 +40,4 @@ análise de solo ESALQ 2013; resultado de análise química terra Piracicaba; ca
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

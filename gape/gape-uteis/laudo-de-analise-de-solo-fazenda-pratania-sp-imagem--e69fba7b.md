@@ -43,4 +43,4 @@ análise de solo Esalq 2012; laudo de solo pH CaCl2; resina trocadora de íons P
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

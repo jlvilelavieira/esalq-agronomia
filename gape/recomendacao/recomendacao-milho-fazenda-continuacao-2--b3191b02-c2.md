@@ -60,4 +60,4 @@ milho talhão [fazenda]; [fazenda]; [fazenda]; [fazenda] Am 01 Am 02; [fazenda] 
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

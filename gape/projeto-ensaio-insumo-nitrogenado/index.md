@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Projeto ensaio insumo nitrogenado"
+title: "Projeto de ensaio com insumo nitrogenado"
 ---
-# Projeto ensaio insumo nitrogenado
+# Projeto de ensaio com insumo nitrogenado
 
 - [Anal.Solo [empresa] [pessoa]](anal-solo-empresa-pessoa--623741d4.html)
 - [Analise Solo [empresa] MILHO](analise-solo-empresa-milho--773479c5.html)

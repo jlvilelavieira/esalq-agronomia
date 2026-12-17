@@ -37,4 +37,4 @@ análise de solo Tangará da Serra 2012; [fazenda] pasto; saturação por bases 
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

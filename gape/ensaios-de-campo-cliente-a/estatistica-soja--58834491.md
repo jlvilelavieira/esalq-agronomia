@@ -32,4 +32,4 @@ soja, produtividade, pmg, massa de mil grãos, vagens por planta, grãos por pla
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

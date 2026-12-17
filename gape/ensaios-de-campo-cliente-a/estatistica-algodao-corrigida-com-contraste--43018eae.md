@@ -36,4 +36,4 @@ algodão, produtividade corrigida, K folha, potássio folha, épocas PP D10 D30,
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

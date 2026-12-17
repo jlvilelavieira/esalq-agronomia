@@ -36,4 +36,4 @@ análise granulométrica; textura do solo; argila silte areia; Buyoucos densíme
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

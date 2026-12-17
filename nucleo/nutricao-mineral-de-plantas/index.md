@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Nutricao mineral de plantas"
+title: "Nutrição mineral de plantas"
 ---
-# Nutricao mineral de plantas
+# Nutrição mineral de plantas
 
 - [1 LSO_420 Nitrogênio](1-lso-420-nitrogenio--7f5b6083.html)
 - [2 LSO_420 Fósforo](2-lso-420-fosforo--de12572b.html)

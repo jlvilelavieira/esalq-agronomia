@@ -75,4 +75,4 @@ recria em pasto; terminação em confinamento; suplementação proteica seca bov
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

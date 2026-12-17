@@ -40,4 +40,4 @@ balanço hídrico soja Correntina; kc soja 1,56; Etc Etp soja safra 2013-2014; C
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

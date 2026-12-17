@@ -37,4 +37,4 @@ matéria orgânica solo ESALQ 2013; análise FQ1 requisição 4793; pH CaCl2 KCl
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

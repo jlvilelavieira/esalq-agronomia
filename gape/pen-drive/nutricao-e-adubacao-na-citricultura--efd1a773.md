@@ -67,4 +67,4 @@ adubação citros; nutrição laranja; exigências nutricionais citros; calagem 
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

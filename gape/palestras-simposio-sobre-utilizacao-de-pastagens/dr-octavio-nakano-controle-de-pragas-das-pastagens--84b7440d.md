@@ -65,4 +65,4 @@ controle de pragas pastagens; percevejo castanho Scaptocoris; cupins cupinzeiro 
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

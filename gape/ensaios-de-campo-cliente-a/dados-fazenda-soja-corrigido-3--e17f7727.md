@@ -40,4 +40,4 @@ potássio soja [fazenda]; doses e épocas K soja PP V4; produtividade soja 4.163
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -34,4 +34,4 @@ workshop fertilidade nutrição de plantas 2014; programação Potirendaba CTO; 
 
 {% endraw %}
 
-[← Palestras tecnicas cana](./) · [GAPE](../) · [painel](../../)
+[← Palestras técnicas de cana](./) · [GAPE](../) · [painel](../../)

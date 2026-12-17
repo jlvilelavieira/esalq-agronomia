@@ -38,4 +38,4 @@ relatório final simpósio cerrado 2014; prestação de contas CAPES evento; pro
 
 {% endraw %}
 
-[← Simposio desafios da fertilidade do solo na regi](./) · [GAPE](../) · [painel](../../)
+[← Simpósio Desafios da Fertilidade do Solo na Região do Cerrado](./) · [GAPE](../) · [painel](../../)

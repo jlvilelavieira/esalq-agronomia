@@ -68,4 +68,4 @@ adubação nitrogenada cana-de-açúcar; cana crua palhada nitrogênio; perdas d
 
 {% endraw %}
 
-[← Palestras tecnicas cana](./) · [GAPE](../) · [painel](../../)
+[← Palestras técnicas de cana](./) · [GAPE](../) · [painel](../../)

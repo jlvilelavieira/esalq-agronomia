@@ -49,4 +49,4 @@ Brachiaria humidicola adubação plantio cobertura; superfosfato simples plantio
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

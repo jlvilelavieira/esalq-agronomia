@@ -59,4 +59,4 @@ dose econômica nitrogênio milho; adubação nitrogenada milho 300 kg ha-1; pot
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

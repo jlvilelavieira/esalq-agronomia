@@ -34,4 +34,4 @@ histórico fertilidade [fazenda] 3ª etapa; análise de solo safra 12-13; pH CaC
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

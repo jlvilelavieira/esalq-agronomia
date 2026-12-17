@@ -31,4 +31,4 @@ algodão potássio Acalanto; análise de solo algodão doses K2O; K2O 140 kg PP 
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

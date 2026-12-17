@@ -34,4 +34,4 @@ proposta amostragem solo eucalipto; orçamento análise de solo ESALQ; glebas de
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

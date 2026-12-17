@@ -35,4 +35,4 @@ O acúmulo cresce do tratamento 1 para o 3, com o 3 no maior valor. A recomenda�
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

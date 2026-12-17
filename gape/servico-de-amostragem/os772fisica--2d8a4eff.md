@@ -55,4 +55,4 @@ análise física de solo; granulometria; textura do solo; areia silte argila; cl
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

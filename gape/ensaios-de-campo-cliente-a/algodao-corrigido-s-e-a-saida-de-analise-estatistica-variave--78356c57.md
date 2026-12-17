@@ -44,4 +44,4 @@ análise de variância; ANOVA; regressão; teste de Tukey; época; dose; bloco; 
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

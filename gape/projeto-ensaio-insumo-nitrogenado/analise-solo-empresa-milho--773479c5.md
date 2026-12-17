@@ -45,4 +45,4 @@ laudo análise solo milho Paraná 2013; calcário 3.37 t/ha PRNT 85; saturação
 
 {% endraw %}
 
-[← Projeto ensaio insumo nitrogenado](./) · [GAPE](../) · [painel](../../)
+[← Projeto de ensaio com insumo nitrogenado](./) · [GAPE](../) · [painel](../../)

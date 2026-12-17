@@ -37,4 +37,4 @@ soja [fazenda], produtividade, potássio na folha, K na folha, ANOVA, Tukey, int
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

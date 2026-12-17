@@ -35,4 +35,4 @@ O resultado mostra que os tratamentos 2 e 3 têm mais P no solo, e o 1 tem o men
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

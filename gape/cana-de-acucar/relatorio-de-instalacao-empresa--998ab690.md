@@ -56,4 +56,4 @@ instalação experimento cana soqueira; zinco boro molibdênio cana; [produto co
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

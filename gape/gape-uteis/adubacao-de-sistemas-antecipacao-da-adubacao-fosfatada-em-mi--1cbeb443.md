@@ -50,4 +50,4 @@ adubação de sistemas; antecipação adubação fosfatada milho soja; MAP sulco
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

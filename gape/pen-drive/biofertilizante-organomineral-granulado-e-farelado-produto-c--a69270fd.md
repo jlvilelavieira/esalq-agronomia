@@ -62,4 +62,4 @@ Nota de leitura: apresentação de 77 slides, 2 sem texto. Os valores das tabela
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

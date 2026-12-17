@@ -63,4 +63,4 @@ adubação cana-de-açúcar; micronutrientes cana; boro cana-de-açúcar; zinco 
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

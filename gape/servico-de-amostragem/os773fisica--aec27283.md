@@ -35,4 +35,4 @@ granulometria planilha; textura do solo xls; areia silte argila; classe textural
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

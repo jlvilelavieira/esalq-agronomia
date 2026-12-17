@@ -59,4 +59,4 @@ suplementação na seca; exigências MAPA suplemento mineral; proteico energéti
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

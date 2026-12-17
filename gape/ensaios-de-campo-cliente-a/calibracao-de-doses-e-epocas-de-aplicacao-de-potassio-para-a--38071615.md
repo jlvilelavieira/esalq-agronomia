@@ -55,4 +55,4 @@ calibração doses potássio soja; épocas aplicação potássio soja; KCl em V4
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

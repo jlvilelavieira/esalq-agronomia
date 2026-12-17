@@ -42,4 +42,4 @@ padrão instalação experimento cana GAPE; amostragem de solo antes do plantio 
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

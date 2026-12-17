@@ -90,4 +90,4 @@ adubação citros boletim 100; recomendação adubação laranja; fósforo sulco
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

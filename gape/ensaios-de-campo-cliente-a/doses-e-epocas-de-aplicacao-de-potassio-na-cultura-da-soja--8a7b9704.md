@@ -41,4 +41,4 @@ potássio soja doses épocas slides; KCl V4 soja [fazenda] Acalanto [fazenda]; p
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -32,4 +32,4 @@ Como no solo arenoso, o tratamento 1 se destaca pelo valor baixo. Nos tratamento
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

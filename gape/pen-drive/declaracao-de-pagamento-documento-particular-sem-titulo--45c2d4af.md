@@ -23,4 +23,4 @@ declaração de pagamento doméstico; faltas justificadas atestado; desconto de 
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

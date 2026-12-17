@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Quimica e fertilidade do solo"
+title: "Química e fertilidade do solo"
 ---
-# Quimica e fertilidade do solo
+# Química e fertilidade do solo
 
 - [LSO_300 10a aula_pratica_-Prod_relativa_classes[1]](lso-300-10a-aula-pratica-prod-relativa-classes-1--72429b4a.html)
 - [LSO_300 14a aula teorica- Micronutrientes no solo[1]](lso-300-14a-aula-teorica-micronutrientes-no-solo-1--a5f7fb7f.html)

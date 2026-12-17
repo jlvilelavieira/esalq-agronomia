@@ -30,4 +30,4 @@ encaminhamento amostras solo ESALQ revisado; [fazenda] Juruena Tagará da Serra;
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

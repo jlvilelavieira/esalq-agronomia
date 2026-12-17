@@ -37,4 +37,4 @@ dados corrigidos soja [fazenda]; produtividade corrigida soja; planilha corrigid
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

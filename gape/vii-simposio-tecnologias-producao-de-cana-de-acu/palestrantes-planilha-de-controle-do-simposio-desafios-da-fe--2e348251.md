@@ -28,4 +28,4 @@ palestrantes fertilidade Cerrado 2014; programação simpósio Goiânia julho 20
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

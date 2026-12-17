@@ -38,4 +38,4 @@ colheita soja potássio [fazenda]; produtividade soja kg/ha sc/ha; peso de mil g
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

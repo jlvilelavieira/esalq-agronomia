@@ -40,4 +40,4 @@ gesso agrícola mapa de aplicação; gesso FORM 1; taxa variável gesso; dose kg
 
 {% endraw %}
 
-[← Servicos de recomendacao cliente c](./) · [GAPE](../) · [painel](../../)
+[← Serviços de recomendação — cliente C](./) · [GAPE](../) · [painel](../../)

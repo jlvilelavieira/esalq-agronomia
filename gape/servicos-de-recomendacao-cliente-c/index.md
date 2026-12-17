@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Servicos de recomendacao cliente c"
+title: "Serviços de recomendação — cliente C"
 ---
-# Servicos de recomendacao cliente c
+# Serviços de recomendação — cliente C
 
 - [[fazenda] - COM ALGUMAS RECOMENDAÇOES](fazenda-com-algumas-recomendacoes--199a28cb.html)
 - [CALCARIO V-60 - PRNT-78](calcario-v-60-prnt-78--19d9be63.html)

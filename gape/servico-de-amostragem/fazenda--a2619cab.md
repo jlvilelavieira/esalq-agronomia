@@ -38,4 +38,4 @@ encaminhamento análise de solo; laboratório ESALQ; 85 amostras; SQ4.1 SQ6 FQ1 
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

@@ -38,4 +38,4 @@ análise micronutrientes solo ESALQ 2013; boro água quente cobre zinco manganê
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

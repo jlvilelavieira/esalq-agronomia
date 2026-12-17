@@ -40,4 +40,4 @@ GAPE Esalq; assessoria adubação pequeno produtor; amostragem de solo; Lei 11.3
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

@@ -44,4 +44,4 @@ volatilização nitrogênio; ureia NBPT; inibidor de urease; perda de N; esponja
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

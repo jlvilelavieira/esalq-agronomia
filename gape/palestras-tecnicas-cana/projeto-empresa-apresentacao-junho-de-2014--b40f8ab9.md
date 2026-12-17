@@ -44,4 +44,4 @@ projeto [empresa]; época de safra cana 270 dias; compactação solo colheita me
 
 {% endraw %}
 
-[← Palestras tecnicas cana](./) · [GAPE](../) · [painel](../../)
+[← Palestras técnicas de cana](./) · [GAPE](../) · [painel](../../)

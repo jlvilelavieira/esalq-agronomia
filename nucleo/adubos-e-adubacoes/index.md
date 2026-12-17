@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Adubos e adubacoes"
+title: "Adubos e adubações"
 ---
-# Adubos e adubacoes
+# Adubos e adubações
 
 - [5 Aula LSN-301 Condicionadores de solo - Uso eficiente do gesso agrícola](5-aula-lsn-301-condicionadores-de-solo-uso-eficiente-do-gesso-agricola--ca551ee9.html)
 - [7 Aula LSN-301 Adubos nitrogenados](7-aula-lsn-301-adubos-nitrogenados--8e0153cc.html)

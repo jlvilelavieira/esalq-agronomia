@@ -41,4 +41,4 @@ potássio soja doses épocas; KCl pré-plantio V4 soja; K2O soja [fazenda] Acala
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

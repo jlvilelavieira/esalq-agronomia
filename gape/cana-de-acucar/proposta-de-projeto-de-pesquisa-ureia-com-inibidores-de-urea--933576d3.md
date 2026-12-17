@@ -40,4 +40,4 @@ proposta projeto ureia NBPT cana; inibidor de urease [empresa] GAPE; orçamento 
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

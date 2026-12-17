@@ -58,4 +58,4 @@ potássio soja; KCl adubação potássica soja; K2O 0 50 100 150 kg ha-1; aplica
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

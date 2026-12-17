@@ -7,11 +7,11 @@ description: "Nestas disciplinas cada aula, apostila ou artigo tem a sua própri
 
 Nestas disciplinas cada aula, apostila ou artigo tem a sua própria ficha.
 
-## Adubos e adubacoes
+## Adubos e adubações
 
 35 fichas · [abrir](adubos-e-adubacoes/)
 
-## Agricultura de precisao
+## Agricultura de precisão
 
 19 fichas · [abrir](agricultura-de-precisao/)
 
@@ -19,15 +19,15 @@ Nestas disciplinas cada aula, apostila ou artigo tem a sua própria ficha.
 
 13 fichas · [abrir](biologia-do-solo/)
 
-## Genese morfologia e classificacao de solos
+## Gênese, morfologia e classificação de solos
 
 26 fichas · [abrir](genese-morfologia-e-classificacao-de-solos/)
 
-## Manejo e conservacao do solo
+## Manejo e conservação do solo
 
 47 fichas · [abrir](manejo-e-conservacao-do-solo/)
 
-## Materia organica do solo
+## Matéria orgânica do solo
 
 27 fichas · [abrir](materia-organica-do-solo/)
 
@@ -35,19 +35,19 @@ Nestas disciplinas cada aula, apostila ou artigo tem a sua própria ficha.
 
 7 fichas · [abrir](microbiologia-e-biotecnologia-do-solo/)
 
-## Nutricao mineral de plantas
+## Nutrição mineral de plantas
 
 58 fichas · [abrir](nutricao-mineral-de-plantas/)
 
-## Producao de cana mandioca e soja
+## Produção de cana, mandioca e soja
 
 74 fichas · [abrir](producao-de-cana-mandioca-e-soja/)
 
-## Producao de cana
+## Produção de cana
 
 10 fichas · [abrir](producao-de-cana/)
 
-## Quimica e fertilidade do solo
+## Química e fertilidade do solo
 
 20 fichas · [abrir](quimica-e-fertilidade-do-solo/)
 

@@ -51,4 +51,4 @@ pastagem trópico úmido; Amazônia pastagem degradação; várzea pecuária Par
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

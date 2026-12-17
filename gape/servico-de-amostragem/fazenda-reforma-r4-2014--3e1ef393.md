@@ -34,4 +34,4 @@ análise de solo [fazenda] 2014; laudo [laboratório] Cuiabá; amostras 23A 23B 
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

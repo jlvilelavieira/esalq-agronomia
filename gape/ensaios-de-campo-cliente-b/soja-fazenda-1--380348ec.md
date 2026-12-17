@@ -38,4 +38,4 @@ ensaio soja [fazenda], população de plantas, blocos casualizados, tratamentos 
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

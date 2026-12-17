@@ -38,4 +38,4 @@ análise de solo [fazenda]; recomendação calagem PRNT 78; V-60 V-65 V-70; satu
 
 {% endraw %}
 
-[← Servicos de recomendacao cliente c](./) · [GAPE](../) · [painel](../../)
+[← Serviços de recomendação — cliente C](./) · [GAPE](../) · [painel](../../)

@@ -45,4 +45,4 @@ mercado de terras pastagens; precificação terra laudo agronômico; valor da te
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

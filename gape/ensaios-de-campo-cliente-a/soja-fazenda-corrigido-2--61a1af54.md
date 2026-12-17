@@ -35,4 +35,4 @@ soja [fazenda], produtividade, ANOVA, Tukey, dose, época PP V4, interação dos
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -38,4 +38,4 @@ algodão caule folha análise; tecido vegetal N P K Ca Mg S; GAPE 22ª remessa; 
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -49,4 +49,4 @@ análise foliar algodão; teores foliares N P K; nutrientes folha algodão; micr
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

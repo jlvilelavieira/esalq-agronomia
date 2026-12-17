@@ -34,4 +34,4 @@ análise foliar algodão; tecido vegetal algodão; teor de N e K folha algodão;
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

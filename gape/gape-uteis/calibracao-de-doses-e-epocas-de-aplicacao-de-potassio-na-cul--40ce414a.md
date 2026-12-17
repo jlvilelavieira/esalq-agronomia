@@ -48,4 +48,4 @@ Palestra do 1º Ciclo de Palestras GAPE, de maio de 2014, sobre um experimento d
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

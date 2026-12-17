@@ -40,4 +40,4 @@ regressão dose algodão [fazenda]; PRODUTIVID dose 260 algodão; época D15 PAR
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

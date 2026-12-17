@@ -103,4 +103,4 @@ feijoeiro; Phaseolus vulgaris; adubação feijão; calagem feijão; gessagem; [e
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

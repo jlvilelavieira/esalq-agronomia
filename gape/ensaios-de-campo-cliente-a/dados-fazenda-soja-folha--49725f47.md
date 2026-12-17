@@ -30,4 +30,4 @@ teores foliares soja; nutrientes soja tratamentos; N P K Ca Mg S soja blocos; mi
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

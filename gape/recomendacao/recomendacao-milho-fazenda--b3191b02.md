@@ -77,4 +77,4 @@ milho; Zea mays; calagem milho V 70%; PRNT 80; gessagem subsuperfície milho; fo
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

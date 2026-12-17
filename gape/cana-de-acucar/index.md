@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Cana de acucar"
+title: "Cana-de-açúcar"
 ---
-# Cana de acucar
+# Cana-de-açúcar
 
 - [4793resultadodeanalise-sq4.1](4793resultadodeanalise-sq4-1--7386f7d5.html)
 - [4793resultadodeanalise-sq6](4793resultadodeanalise-sq6--999ae74b.html)

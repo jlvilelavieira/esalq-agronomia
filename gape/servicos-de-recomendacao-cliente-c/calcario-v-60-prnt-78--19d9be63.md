@@ -42,4 +42,4 @@ calcário V-60 PRNT 78; mapa de aplicação calcário; taxa variável calcário;
 
 {% endraw %}
 
-[← Servicos de recomendacao cliente c](./) · [GAPE](../) · [painel](../../)
+[← Serviços de recomendação — cliente C](./) · [GAPE](../) · [painel](../../)

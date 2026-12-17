@@ -35,4 +35,4 @@ calagem planilha V2 PRNT 88,6; custo do calcário por hectare; necessidade de ca
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

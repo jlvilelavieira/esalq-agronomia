@@ -32,4 +32,4 @@ Os resultados indicam que o tratamento 1 tem o menor valor em massa, teor e acú
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

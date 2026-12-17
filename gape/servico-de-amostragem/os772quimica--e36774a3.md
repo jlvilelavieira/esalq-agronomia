@@ -35,4 +35,4 @@ laudo análise de solo; pastagem Juruena MT; pH CaCl2; fósforo resina; saturaç
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

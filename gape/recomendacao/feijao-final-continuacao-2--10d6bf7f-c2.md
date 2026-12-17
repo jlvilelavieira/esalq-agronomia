@@ -49,4 +49,4 @@ feijoeiro enxofre gesso sulfato de amônio; micronutrientes feijão boro zinco m
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

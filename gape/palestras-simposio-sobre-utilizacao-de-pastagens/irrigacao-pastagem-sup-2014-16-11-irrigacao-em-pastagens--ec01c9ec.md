@@ -77,4 +77,4 @@ irrigação de pastagem; pivô central pastagem custo; aspersão em malha; irrig
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

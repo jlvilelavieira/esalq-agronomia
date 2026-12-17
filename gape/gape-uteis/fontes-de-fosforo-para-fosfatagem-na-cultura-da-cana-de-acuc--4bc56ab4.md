@@ -59,4 +59,4 @@ fosfatagem cana-de-açúcar; fosfato natural reativo Gafsa Arad Djebel-Onk; supe
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

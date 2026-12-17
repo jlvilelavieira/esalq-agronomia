@@ -48,4 +48,4 @@ Endereço da empresa e nomes de pessoas da equipe de apoio não foram transcrito
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

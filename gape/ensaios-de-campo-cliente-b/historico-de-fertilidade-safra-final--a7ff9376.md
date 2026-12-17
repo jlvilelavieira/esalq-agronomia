@@ -47,4 +47,4 @@ histórico de fertilidade [empresa]; [fazenda] [empresa]; safras 2005 a 2013 fer
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

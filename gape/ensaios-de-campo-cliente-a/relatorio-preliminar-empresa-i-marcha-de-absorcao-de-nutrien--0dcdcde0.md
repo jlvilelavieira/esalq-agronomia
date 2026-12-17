@@ -57,4 +57,4 @@ marcha de absorção; acúmulo de nutrientes; algodão; cerrado; São Desidério
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -38,4 +38,4 @@ FINEP patrocínio simpósio 2014; solicitação de patrocínio C,T&I; PDG 2014 F
 
 {% endraw %}
 
-[← Simposio desafios da fertilidade do solo na regi](./) · [GAPE](../) · [painel](../../)
+[← Simpósio Desafios da Fertilidade do Solo na Região do Cerrado](./) · [GAPE](../) · [painel](../../)

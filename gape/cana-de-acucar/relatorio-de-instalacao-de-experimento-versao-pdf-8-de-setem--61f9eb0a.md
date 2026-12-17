@@ -42,4 +42,4 @@ relatório instalação experimento cana 2014 PDF; [cultivar comercial] cana soc
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

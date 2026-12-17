@@ -30,4 +30,4 @@ análise de solo; laudo de fertilidade; Tangará da Serra; [fazenda]; pastagem; 
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

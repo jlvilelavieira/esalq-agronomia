@@ -34,4 +34,4 @@ soja, produtividade, produtividade original, pmg, massa de mil grãos, vagens po
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

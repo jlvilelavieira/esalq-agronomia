@@ -34,4 +34,4 @@ análise de solo [fazenda] milho; quadra 01-02-04-05; quadra 03-09; quadra 06-07
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

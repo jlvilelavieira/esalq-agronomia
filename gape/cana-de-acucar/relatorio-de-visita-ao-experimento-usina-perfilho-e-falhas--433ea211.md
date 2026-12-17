@@ -38,4 +38,4 @@ Relatório de visita de 7 a 9 de fevereiro de 2014 (visita ao experimento em 8 d
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

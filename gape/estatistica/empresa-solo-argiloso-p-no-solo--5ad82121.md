@@ -34,4 +34,4 @@ Os tratamentos 2 e 3 têm os maiores valores de P no solo, e o 1 o menor. Para i
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

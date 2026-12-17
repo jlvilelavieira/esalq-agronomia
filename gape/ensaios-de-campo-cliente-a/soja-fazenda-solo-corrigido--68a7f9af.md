@@ -34,4 +34,4 @@ soja [fazenda], K 0-20, K 20-40, potássio por faixa, teor de K, ANOVA, Tukey, �
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

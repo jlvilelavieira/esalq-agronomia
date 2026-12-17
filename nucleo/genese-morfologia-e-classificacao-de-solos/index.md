@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Genese morfologia e classificacao de solos"
+title: "Gênese, morfologia e classificação de solos"
 ---
-# Genese morfologia e classificacao de solos
+# Gênese, morfologia e classificação de solos
 
 - [Aula 3 LSO310_Manual Desc e Coleta p21_32 e 34_37](aula-3-lso310-manual-desc-e-coleta-p21-32-e-34-37--bb795c7d.html)
 - [Gleissolos e Organossolos](gleisssolos-e-organossolos--3695c6bc.html)

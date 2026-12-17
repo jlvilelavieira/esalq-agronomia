@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Relatorio prof vitti"
+title: "Relatórios do Prof. Vitti"
 ---
-# Relatorio prof vitti
+# Relatórios do Prof. Vitti
 
 - [análise [laboratório]](analise-laboratorio--f9ce5515.html)
 - [relatório [empresa]](relatorio-empresa--a88255b5.html)

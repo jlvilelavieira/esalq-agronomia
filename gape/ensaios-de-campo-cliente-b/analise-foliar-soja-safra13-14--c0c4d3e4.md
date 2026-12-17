@@ -34,4 +34,4 @@ análise foliar soja safra 13-14; teor foliar N P K Ca Mg S; micronutrientes fol
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

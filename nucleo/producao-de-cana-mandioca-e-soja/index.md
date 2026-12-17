@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Producao de cana mandioca e soja"
+title: "Produção de cana, mandioca e soja"
 ---
-# Producao de cana mandioca e soja
+# Produção de cana, mandioca e soja
 
 - [A biosfera no sistema climático: passado e presente](humberto-fluxo-co2--297d56dd.html)
 - [Análise da sazonalidade dos preços do açúcar cristal praticados no Estado de São Paulo (NOTESALQ nº 3, jul. 2003)](sazonalidade-preco-acucar-notesalq-n3-jul2003--16f388f2.html)

@@ -50,4 +50,4 @@ Palestra do Ciclo GAPE 2014 sobre o desempenho de produtos com substâncias húm
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

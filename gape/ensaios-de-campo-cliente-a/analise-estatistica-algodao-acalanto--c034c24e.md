@@ -56,4 +56,4 @@ algodão Acalanto; análise estatística algodão; produtividade algodão @/ha; 
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

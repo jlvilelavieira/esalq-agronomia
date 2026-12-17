@@ -32,4 +32,4 @@ Use como fonte dos dados brutos, não como resultado final. A coluna P no solo e
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

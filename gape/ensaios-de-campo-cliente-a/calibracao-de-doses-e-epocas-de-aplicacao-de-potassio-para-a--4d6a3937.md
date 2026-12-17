@@ -64,4 +64,4 @@ calibração potássio soja [fazenda] 2013/2014 PDF; doses KCl PP V4 soja setemb
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

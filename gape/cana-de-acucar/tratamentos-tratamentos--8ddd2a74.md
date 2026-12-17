@@ -33,4 +33,4 @@ tratamentos experimento cana-de-açúcar; torta de filtro e cinza; inoculante ba
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

@@ -68,4 +68,4 @@ micronutrientes cana-de-açúcar; boro zinco cobre molibdênio cana; deficiênci
 
 {% endraw %}
 
-[← Palestras tecnicas cana](./) · [GAPE](../) · [painel](../../)
+[← Palestras técnicas de cana](./) · [GAPE](../) · [painel](../../)

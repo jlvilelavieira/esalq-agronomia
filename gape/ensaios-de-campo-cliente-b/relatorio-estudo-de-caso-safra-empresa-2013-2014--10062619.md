@@ -45,4 +45,4 @@ safra 2013/2014 [empresa], estudo de caso fazendas, balanço hídrico milho, dé
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

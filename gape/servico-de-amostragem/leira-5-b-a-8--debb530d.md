@@ -45,4 +45,4 @@ adubo orgânico leira 5-B; leira 6 7 8 composto; N 14,0 g/kg composto; P2O5 citr
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

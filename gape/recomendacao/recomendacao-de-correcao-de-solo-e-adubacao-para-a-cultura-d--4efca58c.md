@@ -56,4 +56,4 @@ palma forrageira; Opuntia; adubação palma; calagem palma; gessagem palma; este
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

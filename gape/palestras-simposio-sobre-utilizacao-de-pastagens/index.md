@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Palestras simposio sobre utilizacao de pastagens"
+title: "Palestras do Simpósio sobre Utilização de Pastagens"
 ---
-# Palestras simposio sobre utilizacao de pastagens
+# Palestras do Simpósio sobre Utilização de Pastagens
 
 - [1º SUP 2014 - Estratégias de conservação de gramíneas forrageiras](1o-sup-2014-estrategias-de-conservacao-de-gramineas-forragei--151f3a8d.html)
 - [Comportamento ingestivo de bovinos em pastejo (palestra [empresa])](comportamento-ingestivo-de-bovinos-em-pastejo-palestra-empre--0cc49f77.html)

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Producao de cana"
+title: "Produção de cana"
 ---
-# Producao de cana
+# Produção de cana
 
 - [Biometria em cana-de-açúcar (exemplo de texto de aluno)](biometria-em-cana-de-acucar-exemplo-de-texto-aluno--b3d17d5a.html)
 - [brotacao e biometria](brotacao-e-biometria--09dd117a.html)

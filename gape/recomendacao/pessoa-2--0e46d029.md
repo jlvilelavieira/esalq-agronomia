@@ -40,4 +40,4 @@ análise de solo; fertilidade; calagem; saturação por bases; CTC; matéria org
 
 {% endraw %}
 
-[← Recomendacao](./) · [GAPE](../) · [painel](../../)
+[← Recomendação](./) · [GAPE](../) · [painel](../../)

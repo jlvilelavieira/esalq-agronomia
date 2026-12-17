@@ -41,4 +41,4 @@ teste de aplicação calcário gesso, implemento [produto comercial] [empresa], 
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

@@ -47,4 +47,4 @@ potássio algodão doses épocas; KCl algodão 10 DAE 15 DAE 30 DAE; K2O algodã
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

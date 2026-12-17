@@ -63,4 +63,4 @@ conservação de forragem; silagem de cana-de-açúcar; perdas de MS silagem adi
 
 {% endraw %}
 
-[← Palestras simposio sobre utilizacao de pastagens](./) · [GAPE](../) · [painel](../../)
+[← Palestras do Simpósio sobre Utilização de Pastagens](./) · [GAPE](../) · [painel](../../)

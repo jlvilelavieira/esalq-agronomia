@@ -44,4 +44,4 @@ volatilização NH3 cana-de-açúcar PDF; ureia NBPT cana; inibidor de urease ca
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

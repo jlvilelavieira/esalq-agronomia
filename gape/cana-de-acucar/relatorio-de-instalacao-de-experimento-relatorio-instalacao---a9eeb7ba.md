@@ -45,4 +45,4 @@ experimento cana-de-açúcar 2014; [cultivar comercial]; bactérias solubilizado
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

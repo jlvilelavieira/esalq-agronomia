@@ -33,4 +33,4 @@ análise física de solo; granulometria; textura; areia silte argila; classe tex
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

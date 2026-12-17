@@ -27,4 +27,4 @@ fósforo resina; P resina; análise de solo 2013; Tangará da Serra; [fazenda]; 
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

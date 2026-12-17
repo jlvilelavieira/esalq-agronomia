@@ -35,4 +35,4 @@ laudo solo química; pH CaCl2; fósforo resina; enxofre S turbidimetria; satura�
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

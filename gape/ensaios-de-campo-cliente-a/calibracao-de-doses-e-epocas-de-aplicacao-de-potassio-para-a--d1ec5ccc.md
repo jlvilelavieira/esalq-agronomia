@@ -79,4 +79,4 @@ calibração potássio soja [fazenda] 2013/2014; doses KCl PP V4 soja setembro 2
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

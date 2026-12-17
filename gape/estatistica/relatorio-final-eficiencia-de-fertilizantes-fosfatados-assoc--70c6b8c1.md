@@ -57,4 +57,4 @@ Relatório final de experimento em casa de vegetação, em Piracicaba (SP), que 
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

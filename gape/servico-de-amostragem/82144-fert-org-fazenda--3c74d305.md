@@ -40,4 +40,4 @@ composto orgânico nutrientes totais; N total compostagem; P2O5 total 19,2 g/kg;
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

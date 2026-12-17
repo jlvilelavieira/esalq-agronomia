@@ -27,4 +27,4 @@ VII Simpósio cana-de-açúcar 2015; divulgação simpósio cana; Brasil maior p
 
 {% endraw %}
 
-[← Vii simposio tecnologias producao de cana de acu](./) · [GAPE](../) · [painel](../../)
+[← VII Simpósio de Tecnologias de Produção de Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

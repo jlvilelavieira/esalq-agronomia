@@ -45,4 +45,4 @@ micronutrientes cana-de-açúcar; boro via herbicida cana; zinco falsa ferrugem;
 
 {% endraw %}
 
-[← Pen drive](./) · [GAPE](../) · [painel](../../)
+[← Pen drive (materiais diversos)](./) · [GAPE](../) · [painel](../../)

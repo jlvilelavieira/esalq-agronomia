@@ -38,4 +38,4 @@ chia, experimento de campo, instalação de experimento, [produto comercial], [f
 
 {% endraw %}
 
-[← Ensaios de campo cliente b](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente B](./) · [GAPE](../) · [painel](../../)

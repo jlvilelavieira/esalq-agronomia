@@ -48,4 +48,4 @@ algodão [fazenda] EXTRUTURAS; EXTRUTURA2 algodão; ANOVA algodão bloco 3,007; 
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

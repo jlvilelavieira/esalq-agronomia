@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Recomendacao"
+title: "Recomendação"
 ---
-# Recomendacao
+# Recomendação
 
 - [[pessoa].2](pessoa-2--0e46d029.html)
 - [Feijão FINAL](feijao-final--10d6bf7f.html)

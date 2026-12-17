@@ -42,4 +42,4 @@ análise de variância SISVAR; regressão polinomial dose resposta; desdobrament
 
 {% endraw %}
 
-[← Interpretacao de resultados e analise estatistic](./) · [GAPE](../) · [painel](../../)
+[← Interpretação de resultados e análise estatística](./) · [GAPE](../) · [painel](../../)

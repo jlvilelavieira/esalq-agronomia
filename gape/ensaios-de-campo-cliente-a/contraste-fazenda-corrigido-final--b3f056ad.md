@@ -43,4 +43,4 @@ contraste algodão [fazenda] corrigido final; PRODUTIVID contraste T1 T4 vs T2 T
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -32,4 +32,4 @@ Usar como conferência dos números da proposta. Os valores de Plan1 (1,248 kg N
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

@@ -57,4 +57,4 @@ potássio soja Oeste da Bahia; calibração doses K2O soja; época aplicação p
 
 {% endraw %}
 
-[← Gape uteis](./) · [GAPE](../) · [painel](../../)
+[← Materiais úteis do GAPE](./) · [GAPE](../) · [painel](../../)

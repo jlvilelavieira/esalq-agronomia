@@ -54,4 +54,4 @@ instalação experimento cana-de-açúcar setembro 2014; [cultivar comercial] va
 
 {% endraw %}
 
-[← Cana de acucar](./) · [GAPE](../) · [painel](../../)
+[← Cana-de-açúcar](./) · [GAPE](../) · [painel](../../)

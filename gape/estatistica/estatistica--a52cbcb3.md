@@ -38,4 +38,4 @@ perda acumulada N época; ANOVA tratamento época interação; Tukey NBPT época
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

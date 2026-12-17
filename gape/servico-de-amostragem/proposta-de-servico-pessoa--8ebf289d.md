@@ -36,4 +36,4 @@ proposta de serviço amostragem de solo; orçamento análise de solo; recomenda�
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

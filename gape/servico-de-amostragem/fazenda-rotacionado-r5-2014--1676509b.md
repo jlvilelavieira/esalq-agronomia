@@ -32,4 +32,4 @@ análise de solo pastagem 2014; laudo [laboratório]; Juruena MT; [fazenda]; amo
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

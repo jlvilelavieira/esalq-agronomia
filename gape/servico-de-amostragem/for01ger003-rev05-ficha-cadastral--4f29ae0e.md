@@ -26,4 +26,4 @@ ficha cadastral; formulário de cadastro cliente; FOR01GER003; envio de amostras
 
 {% endraw %}
 
-[← Servico de amostragem](./) · [GAPE](../) · [painel](../../)
+[← Serviço de amostragem](./) · [GAPE](../) · [painel](../../)

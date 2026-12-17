@@ -49,4 +49,4 @@ algodão acalanto análise de variância; EXTRUTURAS K_FOLHA algodão; teste Tuk
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -38,4 +38,4 @@ análise de solo; laudo laboratorial; Uberlândia MG; fertilidade do solo; P res
 
 {% endraw %}
 
-[← Relatorio prof vitti](./) · [GAPE](../) · [painel](../../)
+[← Relatórios do Prof. Vitti](./) · [GAPE](../) · [painel](../../)

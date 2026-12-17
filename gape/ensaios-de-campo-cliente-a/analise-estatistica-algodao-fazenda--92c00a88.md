@@ -48,4 +48,4 @@ KCl algodão; cloreto de potássio algodão; teste de KCl [fazenda]; produtivida
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

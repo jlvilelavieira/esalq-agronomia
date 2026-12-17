@@ -68,4 +68,4 @@ marcha de absorção nitrogênio algodão herbáceo; [cultivar comercial]; Gossy
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

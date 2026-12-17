@@ -38,4 +38,4 @@ estação meteorológica Correntina 83286; temperatura máxima mínima diária o
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

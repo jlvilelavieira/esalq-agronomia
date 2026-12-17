@@ -43,4 +43,4 @@ comparação de laboratórios; análise de solo; [laboratório]; [laboratório];
 
 {% endraw %}
 
-[← Relatorio prof vitti](./) · [GAPE](../) · [painel](../../)
+[← Relatórios do Prof. Vitti](./) · [GAPE](../) · [painel](../../)

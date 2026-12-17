@@ -42,4 +42,4 @@ chuvas [fazenda] 2013/2014; pluviometria mensal safra; controle de chuvas fazend
 
 {% endraw %}
 
-[← Ensaios de campo cliente a](./) · [GAPE](../) · [painel](../../)
+[← Ensaios de campo — cliente A](./) · [GAPE](../) · [painel](../../)

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Vii simposio tecnologias producao de cana de acu"
+title: "VII Simpósio de Tecnologias de Produção de Cana-de-açúcar"
 ---
-# Vii simposio tecnologias producao de cana de acu
+# VII Simpósio de Tecnologias de Produção de Cana-de-açúcar
 
 - [AnexoIII-Termo-Solicitacao-AUXPE-CAPES](anexoiii-termo-solicitacao-auxpe-capes--17209018.html)
 - [AnexoIII-TermoSolicitacaoAUXPE CAPES](anexoiii-termosolicitacaoauxpe-capes--4b0c461c.html)

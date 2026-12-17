@@ -38,4 +38,4 @@ Use como base de entrada para a ANOVA em blocos casualizados e para comparação
 
 {% endraw %}
 
-[← Estatistica](./) · [GAPE](../) · [painel](../../)
+[← Estatística](./) · [GAPE](../) · [painel](../../)

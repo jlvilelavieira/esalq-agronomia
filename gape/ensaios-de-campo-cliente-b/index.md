@@ -1,8 +1,8 @@
 ---
 layout: default
-title: "Ensaios de campo cliente b"
+title: "Ensaios de campo — cliente B"
 ---
-# Ensaios de campo cliente b
+# Ensaios de campo — cliente B
 
 - [[fazenda]](fazenda--3711d7e9.html)
 - [[fazenda]](fazenda--aefd83f8.html)
