@@ -20,3 +20,8 @@ webmaster_verifications:
   google: ""
 header_pages: [busca.md, disciplinas/index.md, nucleo/index.md, sinteses/index.md, gape/index.md, sobre.md]
 exclude: [README.md, LICENSE.md, _stats.json, CITATION.cff]
+defaults:
+  - scope:
+      path: ""
+    values:
+      image: /assets/og-image.png

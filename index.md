@@ -1,6 +1,6 @@
 ---
 layout: default
-title: Painel
+title: Acervo Agronomia ESALQ
 description: "Resumos de 65 disciplinas da ESALQ-USP, fichas de solos e adubação, material técnico do GAPE e sínteses temáticas, com busca. Uso livre para estudo."
 ---
 # Acervo Agronomia ESALQ
